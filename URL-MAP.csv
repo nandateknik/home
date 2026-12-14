@@ -1,0 +1,11 @@
+﻿old_url,new_path_or_url,migration_method
+https://www.nandateknik.com/,/,Preserve homepage canonical
+https://www.nandateknik.com/p/tentang-kami.html,/tentang-kami/,Meta refresh + JS redirect
+https://www.nandateknik.com/p/layanan-hvac.html,/layanan/ac-hvac/,Meta refresh + JS redirect
+https://www.nandateknik.com/p/layanan-jaringan-dan-cctv.html,/layanan/,Combined service page redirects to service overview
+https://www.nandateknik.com/p/galeri-foto.html,/portofolio/,Meta refresh + JS redirect
+https://www.nandateknik.com/p/kebijakan-privasi.html,/kebijakan-privasi/,Meta refresh + JS redirect
+https://www.nandateknik.com/p/shop.html,/p/shop.html,Temporary holding page; redirect only after toko.nandateknik.com is live
+https://www.nandateknik.com/2026/11/internet-sering-lemot-rto-di-jam-sibuk.html,/2026/11/internet-sering-lemot-rto-di-jam-sibuk.html,Exact article path retained
+https://www.nandateknik.com/2026/11/cctv-tidak-bisa-dipantau-dari-hp-ini.html,/2026/11/cctv-tidak-bisa-dipantau-dari-hp-ini.html,Exact article path retained
+https://www.nandateknik.com/2026/11/ac-bocor-air-di-dalam-rumah-ini-7.html,/2026/11/ac-bocor-air-di-dalam-rumah-ini-7.html,Exact article path retained

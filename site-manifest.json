@@ -1,0 +1,16 @@
+{
+  "brand": "Nanda Teknik Banyuwangi",
+  "domain": "https://www.nandateknik.com",
+  "shop": "https://toko.nandateknik.com/",
+  "phone": "+62 823-3120-1148",
+  "main_divisions": [
+    "AC Service & HVAC",
+    "CCTV & Security System",
+    "Server & Network Engineering",
+    "Kitchen Engineering",
+    "Electrical Engineering",
+    "Software House"
+  ],
+  "migration_build": "Phase 1 preview",
+  "generated_on": "2026-12-13"
+}
